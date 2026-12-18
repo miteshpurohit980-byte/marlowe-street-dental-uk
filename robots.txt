@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://miteshpurohit980-byte.github.io/marlowe-street-dental-uk/sitemap.xml
